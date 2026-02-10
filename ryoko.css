@@ -1,0 +1,45 @@
+body {
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+  background: #f6f5f2;
+  margin: 0;
+  padding: 40px;
+  text-align: center;
+}
+
+/* タイトル */
+h1 {
+  margin-bottom: 30px;
+  letter-spacing: 2px;
+  font-weight: 600;
+}
+
+/* 地図全体 */
+svg {
+  width: 700px;
+  max-width: 95%;
+}
+
+/* 県 共通 */
+.prefecture path {
+  fill: #e4e1db;
+  stroke: #ffffff;
+  stroke-width: 1.5;
+  transition: all 0.25s ease;
+  cursor: pointer;
+}
+
+/* ホバー */
+.prefecture path:hover {
+  fill: #b8ab9f;
+  transform: translateY(-2px);
+}
+
+/* 行った県 */
+.visited path {
+  fill: #7d6f63;
+}
+
+/* クリック時 */
+.prefecture path:active {
+  transform: translateY(0px) scale(0.98);
+}
