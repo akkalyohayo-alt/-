@@ -29,10 +29,13 @@ svg {
 }
 
 /* ホバー */
+
+
 .prefecture path:hover {
   fill: #b8ab9f;
   transform: translateY(-2px);
 }
+ 
 
 /* 行った県 */
 .visited path {

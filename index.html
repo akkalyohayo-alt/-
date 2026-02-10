@@ -338,7 +338,19 @@
   </style>
 </head>
 <body>
+<script>
+	pref.addEventListener("click", e => {
+  tooltip.textContent = pref.dataset.name;
+  tooltip.classList.add("show");
 
+  tooltip.style.left = (window.innerWidth / 2 - 40) + "px";
+  tooltip.style.top = (window.innerHeight - 120) + "px";
+
+  setTimeout(() => {
+    tooltip.classList.remove("show");
+  }, 1500);
+});
+</script>
 
 
 </body>
